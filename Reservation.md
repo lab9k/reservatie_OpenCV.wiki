@@ -6,6 +6,6 @@ This is the first frame when you open the application, it contains 3 things:
 * Some information about the application
 * Continue button 
 
-[Next frame](https://github.com/lab9k/reservatie_OpenCV/wiki/Date-Time-picker)
+[Next frame](https://github.com/lab9k/reservatie_OpenCV/wiki/Date-time-picker)
 
 > [Html code](https://github.com/lab9k/reservatie_OpenCV/blob/master/reservatie_open_cv/templates/reservatie_open_cv/index.html) for button and the information text
