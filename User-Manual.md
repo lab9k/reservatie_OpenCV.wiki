@@ -4,4 +4,4 @@ All you have to do is press a couple amount of buttons, and stand still. First y
 
 # Source code
 
-In the [readme](https://github.com/lab9k/reservatie_OpenCV) you can find all the set up stuff and in the [homepage](https://github.com/lab9k/reservatie_OpenCV/wiki) of the wiki you can find a small list of basic required hardware you need to run this application.
+In the [readme](https://github.com/lab9k/reservatie_OpenCV) you can find all the set up stuff and in the [homepage](https://github.com/lab9k/reservatie_OpenCV/wiki) of the wiki you can find a small list of basic required hardware you need to run this application. [Here](https://github.com/lab9k/reservatie_OpenCV/blob/master/Documentation/Use%20Case.pdf) you can find the use case of the project
