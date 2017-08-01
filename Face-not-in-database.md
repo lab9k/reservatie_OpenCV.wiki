@@ -4,7 +4,7 @@ Remember that we took that picture? Well we found a face but that face is not in
 
 A list of what you can see on the page:
 
-* [Image](https://github.com/lab9k/reservatie_OpenCV/blob/master/reservatie_open_cv/static/reservatie_open_cv/img/avatar.jpg)
+* [Image](https://github.com/lab9k/reservatie_OpenCV/blob/master/reservatie_open_cv/static/reservatie_open_cv/img/unknown.jpg)
 * Explanation what happens
 * Continue button 
 
