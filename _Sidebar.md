@@ -9,18 +9,18 @@
 
 [Deployment diagrams](https://github.com/lab9k/reservatie_OpenCV/wiki/Deployment-diagrams)
 
-[Frame by frame](https://github.com/lab9k/reservatie_OpenCV/wiki/User-manual)
+# Frame by frame
 
-[Reservation]()
+[Reservation](https://github.com/lab9k/reservatie_OpenCV/wiki/Reservation)
 
-[Date and Time picker]()
+[Date and Time picker](https://github.com/lab9k/reservatie_OpenCV/wiki/Date-time-picker)
 
-[No Rooms found]()
+[No Rooms found](https://github.com/lab9k/reservatie_OpenCV/wiki/No-rooms-available)
 
-[Take a picture]()
+[Take a picture](https://github.com/lab9k/reservatie_OpenCV/wiki/Take-picture)
 
-[No faces detected]()
+[No faces detected](https://github.com/lab9k/reservatie_OpenCV/wiki/No-faces-detected)
 
-[No faces recognized]()
+[No faces recognized](https://github.com/lab9k/reservatie_OpenCV/wiki/Face-not-in-database)
 
-[Confirmation]()
+[Confirmation](https://github.com/lab9k/reservatie_OpenCV/wiki/Confirmation)
