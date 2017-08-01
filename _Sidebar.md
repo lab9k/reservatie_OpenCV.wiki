@@ -3,6 +3,6 @@
 
 [User Manual](https://github.com/lab9k/reservatie_OpenCV/wiki/User-manual)
 
-#Diagrams
+# Diagrams
 
 [Package diagrams](https://github.com/lab9k/reservatie_OpenCV/wiki/Package-diagrams)
