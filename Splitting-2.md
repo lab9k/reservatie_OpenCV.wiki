@@ -4,6 +4,6 @@ So we took a picture and analyse it we have two possibilities, first one is you 
 
 
 The options:
-* [Sorry no rooms left](https://github.com/lab9k/reservatie_OpenCV/wiki/No-rooms-available)
+* [Sorry couldn't detect a face](https://github.com/lab9k/reservatie_OpenCV/wiki/No-faces-detected)
 
 * It is the same page as [Take a picture](https://github.com/lab9k/reservatie_OpenCV/wiki/Take-picture) just the text has changed, the real next [step](https://github.com/lab9k/reservatie_OpenCV/wiki/Splitting-3)
