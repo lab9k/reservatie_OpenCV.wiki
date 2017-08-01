@@ -1,4 +1,4 @@
-# No faces detected
+# No faces recognized
 
 Remember that we took that picture? Well we found a face but that face is not in the database, is that person allowed to reserve? Or did he change a lot lately or the recognition wasn't high enough match, we can't know that so you have to restart all of it.
 
